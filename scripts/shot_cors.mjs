@@ -74,7 +74,7 @@ await shot(join(OUT, 'cors-home.jpg'));
 await goto('/studio');
 await shot(join(OUT, 'cors-studio.jpg'));
 
-const sheet = await evalJs(`(async () => { const m = await import('/assets/aiShared-PITDRMok.js'); const j = async (p) => (await (await fetch('/data/' + p)).json())[0]; const recipe = { mode: 'default', portrait: await j('portrait-zh.json'), costume: await j('costume-zh.json'), pose: await j('pose-zh.json') }; const url = await m.A(recipe); return { url, info: { portrait: recipe.portrait['\u6a19\u984c'], costume: recipe.costume['\u670d\u88dd\u540d\u7a31'], pose: recipe.pose['\u59ff\u52e2\u540d\u7a31'] } }; })()`);
+const sheet = await evalJs(`(async () => { const B = window.__apgBase || ''; const m = await import(B + '/assets/aiShared-PITDRMok.js'); const j = async (p) => (await (await fetch(B + '/data/' + p)).json())[0]; const recipe = { mode: 'default', portrait: await j('portrait-zh.json'), costume: await j('costume-zh.json'), pose: await j('pose-zh.json') }; const url = await m.A(recipe); return { url, info: { portrait: recipe.portrait['\u6a19\u984c'], costume: recipe.costume['\u670d\u88dd\u540d\u7a31'], pose: recipe.pose['\u59ff\u52e2\u540d\u7a31'] } }; })()`);
 const b64 = sheet.url.split(',')[1];
 writeFileSync(join(OUT, 'cors-sheet.jpg'), Buffer.from(b64, 'base64'));
 console.log(JSON.stringify({ sheetBytes: Buffer.from(b64, 'base64').length, info: sheet.info }));
