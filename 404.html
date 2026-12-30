@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<script>window.__apgBase="/ai-pose-gallery-zh-tw";</script>
+<script>
+(function(){
+  var P=["https://wsrv.nl/?url=","https://images.weserv.nl/?url="];
+  function cors(u){
+    if(typeof u!=="string"||!u)return [u];
+    if(/^(data:|blob:)/i.test(u))return [u];
+    var a;try{a=new URL(u,location.href)}catch(e){return [u]}
+    if(a.protocol!=="http:"&&a.protocol!=="https:")return [u];
+    if(a.origin===location.origin)return [u];
+    var out=[u],t=encodeURIComponent(a.host+a.pathname+a.search);
+    for(var i=0;i<P.length;i++)out.push(P[i]+t+"&output=webp&q=100");
+    return out;
+  }
+  window.__apgCors=cors;
+  window.__apgFetch=async function(u,sig){
+    var L=cors(u),last;
+    for(var i=0;i<L.length;i++){try{return await fetch(L[i],{signal:sig})}catch(e){last=e}}
+    throw last||new Error("fetch failed");
+  };
+})();
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>POSE &amp; CHARACTER Atlas｜AI 角色四合一參考庫（原創角色卡 · 姿勢 · 服裝 · 人像）</title>
+<meta name="description" content="AI 角色四合一參考庫收錄 1,000 張純原創角色設定卡（三視圖 + 服裝拆解）、1,439 張多角度人體姿勢與深度圖、3,224 套服裝穿搭與 1,499 張 CC0 人像髮型參考，支援中文 / English / ไทย / 한국어 與多模型線上合成。">
+<meta name="keywords" content="AI 角色卡,角色設定集,三視圖,AI 姿勢,姿勢參考,服裝參考,人像參考,人體姿勢,繪畫參考,POSE 圖庫,Nano Banana,gpt-image,ComfyUI,AI 捏人">
+<meta name="author" content="Anhao">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="application-name" content="POSE &amp; CHARACTER Atlas">
+<link rel="canonical" href="https://ai-pose-gallery.anhao.app/">
+<link rel="sitemap" type="application/xml" href="data:text/xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHVybHNldCB4bWxucz0iaHR0cDovL3d3dy5zaXRlbWFwcy5vcmcvc2NoZW1hcy9zaXRlbWFwLzAuOSI+CiAgPHVybD4KICAgIDxsb2M+aHR0cHM6Ly9haS1wb3NlLWdhbGxlcnkuYW5oYW8uYXBwLzwvbG9jPgogICAgPGxhc3Rtb2Q+MjAyNi0xMC0yNzwvbGFzdG1vZD4KICAgIDxjaGFuZ2VmcmVxPndlZWtseTwvY2hhbmdlZnJlcT4KICAgIDxwcmlvcml0eT4xLjA8L3ByaW9yaXR5PgogIDwvdXJsPgo8L3VybHNldD4K">
+<link rel="alternate" hreflang="zh-CN" href="https://ai-pose-gallery.anhao.app/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:site_name" content="POSE &amp; CHARACTER Atlas">
+<meta property="og:title" content="POSE &amp; CHARACTER Atlas｜AI 角色四合一參考庫（1,000 原創角色卡 · 姿勢 · 服裝 · 人像）">
+<meta property="og:description" content="7,162 條參考資料（1,000 張三視圖+服裝拆解原創角色卡 + 1,439 姿勢/深度 + 3,224 服裝 + 1,499 人像），支援雙模式角色配方與 AI 線上生圖。">
+<meta property="og:url" content="https://ai-pose-gallery.anhao.app/">
+<meta property="og:image" content="https://ai-pose-gallery.anhao.app/og-cover.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="POSE &amp; CHARACTER Atlas｜AI 角色四合一參考庫（含 1,000 張原創角色卡）">
+<meta name="twitter:description" content="1,000 張純原創三視圖角色設定卡 + 1,439 姿勢 + 3,224 服裝 + 1,499 人像，支援 GPT Image / Gemini / ComfyUI 線上合成（中文 / EN / ไทย / 한국어）。">
+<meta name="twitter:image" content="https://ai-pose-gallery.anhao.app/og-cover.jpg">
+<meta name="twitter:site" content="@anhao_ai">
+<meta name="twitter:creator" content="@anhao_ai">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2318181b'/%3E%3Ccircle cx='16' cy='9' r='3.2' fill='white'/%3E%3Cpath d='M16 13.5c-2.5 0-4 1.6-4 3.8v3.8h2v7h4v-7h2v-3.8c0-2.2-1.5-3.8-4-3.8z' fill='white'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://ai-pose-gallery.anhao.app/#website",
+      "url": "https://ai-pose-gallery.anhao.app/",
+      "name": "POSE & CHARACTER Atlas",
+      "alternateName": "AI 角色四合一參考庫",
+      "description": "7,162 條 AI 繪畫角色參考資料（1,000 張原創角色設定卡 + 多角度姿勢與深度圖 + 服裝穿搭 + CC0 人像髮型）。",
+      "inLanguage": "zh-Hant-TW"
+    }
+  ]
+}
+</script>
+  <script type="module" crossorigin src="/ai-pose-gallery-zh-tw/assets/index-D23wWKwr.js"></script>
+  <link rel="modulepreload" crossorigin href="/ai-pose-gallery-zh-tw/assets/rolldown-runtime-XKyaHtl9.js">
+  <link rel="modulepreload" crossorigin href="/ai-pose-gallery-zh-tw/assets/react-vendor-CvdC6zOt.js">
+  <link rel="modulepreload" crossorigin href="/ai-pose-gallery-zh-tw/assets/tanstack-vendor-B32GYSW8.js">
+  <link rel="modulepreload" crossorigin href="/ai-pose-gallery-zh-tw/assets/i18n-W3tHSmK-.js">
+  <link rel="modulepreload" crossorigin href="/ai-pose-gallery-zh-tw/assets/aiShared-PITDRMok.js">
+  <link rel="modulepreload" crossorigin href="/ai-pose-gallery-zh-tw/assets/ui-vendor-Bqg7hVhf.js">
+  <link rel="stylesheet" crossorigin href="/ai-pose-gallery-zh-tw/assets/index-eP9c5Ay5.css">
+</head>
+<body>
+  <div id="root"></div>
+</body>
+</html>
